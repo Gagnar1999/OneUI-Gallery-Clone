@@ -1,4 +1,4 @@
-package apw.sec.android.gallery
+package apw.sec.android.gallery.apw.sec.android.gallery.repository
 
 import apw.sec.android.gallery.AlbumItem
 

@@ -3,6 +3,7 @@ package apw.sec.android.gallery
 import android.content.Context
 import android.net.Uri
 import android.widget.Toast
+import apw.sec.android.gallery.apw.sec.android.gallery.repository.AlbumRepository
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.BufferedReader

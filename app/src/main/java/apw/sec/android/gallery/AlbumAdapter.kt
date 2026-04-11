@@ -16,6 +16,8 @@ import androidx.core.net.toUri
 import androidx.core.widget.addTextChangedListener
 import androidx.preference.PreferenceManager
 import androidx.recyclerview.widget.RecyclerView
+import apw.sec.android.gallery.apw.sec.android.gallery.repository.AlbumRepository
+import apw.sec.android.gallery.apw.sec.android.gallery.storage.AlbumPrefs
 import apw.sec.android.gallery.components.AlbumImage
 import apw.sec.android.gallery.components.GroupCoverView
 import com.bumptech.glide.Glide

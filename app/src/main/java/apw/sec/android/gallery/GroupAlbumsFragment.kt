@@ -11,7 +11,7 @@ import androidx.recyclerview.widget.RecyclerView
 import apw.sec.android.gallery.Albums
 import apw.sec.android.gallery.R
 import dev.oneuiproject.oneui.layout.ToolbarLayout
-import apw.sec.android.gallery.AlbumRepository
+import apw.sec.android.gallery.apw.sec.android.gallery.repository.AlbumRepository
 import apw.sec.android.gallery.GroupAlbumAdapter
 
 

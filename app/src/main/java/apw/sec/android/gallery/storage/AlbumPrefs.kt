@@ -1,13 +1,12 @@
-package apw.sec.android.gallery
+package apw.sec.android.gallery.apw.sec.android.gallery.storage
 
 import android.content.Context
-
 
 object AlbumPrefs {
         private const val PREF_NAME = "EssentialAlbums"
         private const val KEY_ESSENTIAL_ALBUMS = "essential_album_list"
 
-    
+
         fun getEssentialAlbums(context: Context): Set<String> {
             val prefs = context.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE)
             return prefs.getStringSet(KEY_ESSENTIAL_ALBUMS, emptySet()) ?: emptySet()
@@ -28,4 +27,3 @@ object AlbumPrefs {
             setEssentialAlbums(context, current)
         }
     }
-

@@ -24,6 +24,7 @@
     import apw.sec.android.gallery.AlbumItem
     import apw.sec.android.gallery.databinding.ActivityMainBinding
     import apw.sec.android.gallery.AlbumSortType
+    import apw.sec.android.gallery.apw.sec.android.gallery.repository.AlbumRepository
     import com.google.android.material.bottomnavigation.BottomNavigationView
     import com.jaredrummler.android.colorpicker.ColorPickerDialog
     import com.jaredrummler.android.colorpicker.ColorPickerDialogListener

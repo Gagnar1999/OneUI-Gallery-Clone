@@ -12,6 +12,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.cardview.widget.CardView
 import androidx.recyclerview.widget.GridLayoutManager
+import apw.sec.android.gallery.apw.sec.android.gallery.repository.AlbumRepository
 import apw.sec.android.gallery.databinding.ActivityAllAlbumsBinding
 import com.google.android.material.bottomnavigation.BottomNavigationView
 
