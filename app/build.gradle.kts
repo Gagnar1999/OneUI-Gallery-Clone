@@ -78,4 +78,12 @@ dependencies {
     annotationProcessor("com.github.bumptech.glide:compiler:4.15.1")
 
     implementation("com.jaredrummler:colorpicker:1.1.0")
+
+    val nav_version = "2.9.7"
+
+    // Views/Fragments integration
+    implementation("androidx.navigation:navigation-fragment:$nav_version"){
+
+    }
+   implementation("androidx.navigation:navigation-ui:$nav_version")
 }
